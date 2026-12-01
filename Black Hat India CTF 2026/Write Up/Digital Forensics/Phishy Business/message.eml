@@ -1,0 +1,101 @@
+Received: from mail.conf-board.example (mail.conf-board.example
+ [198.51.100.23]) by mx.harborline.example with ESMTPS id 7c3d19a2; Thu, 16
+ Jul 2026 08:02:11 +0000
+Received: from mailspring-gw.internal (unknown [203.0.113.9]) (Authenticated
+ sender: web7mtr) by mail.conf-board.example with ESMTPA id q41zz88; Thu, 16
+ Jul 2026 08:01:58 +0000
+Received: from [45.83.220.71] (helo=printer-fx-9.lan) by mailsprings.example
+ with smtps (MailSprings relay 3.1.4) id 9912744; Thu, 16 Jul 2026 08:01:44
+ +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=conf-board.example;
+ s=sel2026; t=1784188918; bh=F4pX9zQk0m2VvJqL8yHnT1wRs=;
+ h=From:To:Subject:Date; b=AAAA
+DKIM-Signature: v=1; a=ed25519-sha256; d=mailsprings.example; s=relay;
+ bh=Zm9vYmFyYmF6cXV1eDk5ODc3NjY1NTQ0MzMzMjIxMTA=; h=From:Subject;
+ b=truncated.invalid
+From: Board Secretary <secretary@conf-board.example>
+Reply-To: exec treasury <treasury.desk@conf-board-mail.example>
+Return-Path: bounce@mailer-springs.example
+X-Originating-IP: [45.83.220.71]
+X-Mailer: MailSprings 3.1.4 (web7mtr)
+To: finance-team@harborline.example
+Subject: Urgent: wire authorization needed before Friday close
+Date: Thu, 16 Jul 2026 08:03:20 -0000
+Message-ID: <q41zz88.9912744@mailsprings.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0382451369092306233=="
+
+--===============0382451369092306233==
+Content-Type: multipart/alternative;
+ boundary="===============4339513064691534084=="
+
+--===============4339513064691534084==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Team,
+
+The board requires a signed wire authorization before Friday's close. Full co=
+ntext is in the forwarded thread attached (Q3_report.eml). Reply only to my p=
+ersonal desk address below.
+
+- R. Vasquez, Board Secretary
+
+--===============4339513064691534084==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<html><body style="font-family:Georgia,serif">
+<p>Team,</p>
+<p>The board requires a signed wire authorization before Friday's close.
+Full context is in the forwarded thread attached (see <i>Q3_report.eml</i>).
+Reply only to my personal desk address below.</p>
+<p>&mdash; R. Vasquez, Board Secretary</p>
+<p style="color:#888;font-size:0.85em">This mailbox is monitored for
+compliance.</p>
+</body></html>
+
+--===============4339513064691534084==--
+
+--===============0382451369092306233==
+Content-Type: message/rfc822
+MIME-Version: 1.0
+Content-Disposition: attachment; filename="Q3_report.eml"
+
+From: secretary@conf-board.example
+To: treasury.desk@conf-board-mail.example
+Subject: Re: wire authorization =?utf-8?b?4oCU?= details as discussed
+Date: Thu, 16 Jul 2026 07:13:20 -0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1051454972348758982=="
+
+--===============1051454972348758982==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Per the call =E2=80=94 account details and the recovery phrase are in the att=
+ached note. Burn after reading.
+
+--===============1051454972348758982==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_scan.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNgYGBgAAAABQABh6FO
+1AAAAABJRU5ErkJggg==
+
+--===============1051454972348758982==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="notes.txt"
+MIME-Version: 1.0
+
+SU5URVJOQUwgTk9URSAtIERPIE5PVCBGT1JXQVJECj09PT09PT09PT09PT09PT09PT09PT09PT09
+PT09PT0KTmV3IGJlbmVmaWNpYXJ5IGNoZWNrcyBvdXQgcGVyIHRoZSByZWdpc3RyeS4KcmVjb3Zl
+cnkgcGhyYXNlOiBCbGFja0hhdEluZGlhe3BoMXNoX2ZyMTNkX3RoMXNfdDFtM30KLSBUCg==
+
+--===============1051454972348758982==--
+
+--===============0382451369092306233==--
